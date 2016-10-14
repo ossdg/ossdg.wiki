@@ -8,5 +8,6 @@ setup for development
 
 3. open code in editor: `subl .` or `atom .`
 4. open site (presentation)
-    a. open index.html in web browser
-    b. `python -m SimpleHTTPServer`  run this command and go to [http://localhost:8000](http://localhost:8000)
+    1. open index.html in web browser
+         OR
+    2. `python -m SimpleHTTPServer`  run this command and go to [http://localhost:8000](http://localhost:8000)
