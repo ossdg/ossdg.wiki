@@ -25,3 +25,5 @@ hosting web in free
 
 https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/Publishing_your_website
 
+https://www.codecademy.com/learn/deploy-a-website
+
